@@ -44,6 +44,45 @@
 .voltage-alert>span:first-child{font-size:2.15rem;background:#c62828;color:#fff;border-radius:9px;width:44px;height:44px;display:grid;place-items:center;flex:0 0 44px}
 .voltage-alert strong{font-size:1.32rem;line-height:1.15;color:#a31620;letter-spacing:.07em}
 .voltage-alert small{font-size:.83rem;font-weight:750;color:#583800}
+
+/* Marca-d'água visual em todo o conteúdo textual dos produtos vendidos.
+   A tarja VENDIDO sobre a foto permanece forte e legível. */
+.card.sold .info .category,
+.card.sold .info h2,
+.card.sold .info .price,
+.card.sold .info .subtitle,
+.card.sold .info li,
+.card.sold .info li:before,
+.card.sold .info .comparison,
+.card.sold .info .comparison *,
+.card.sold .info .warning,
+.card.sold .info .condition,
+.card.sold .info .reference,
+.card.sold .info .price-source,
+.card.sold .info .price-source *,
+.card.sold .info p,
+.card.sold .info small{
+  color:#aebbb2 !important;
+  opacity:.58;
+}
+.card.sold .info .comparison,
+.card.sold .info .warning,
+.card.sold .info .condition,
+.card.sold .info .reference{
+  background:#f5f6f2 !important;
+  border-color:#e7ebe5 !important;
+}
+.card.sold .info .comparison .discount,
+.card.sold .info .comparison .compare-track,
+.card.sold .info .comparison .compare-track span{
+  background:#dce3dc !important;
+}
+.card.sold .info .sold-status{
+  color:rgba(181,31,44,.52) !important;
+  border:1px dashed rgba(181,31,44,.35) !important;
+  background:rgba(252,235,237,.38) !important;
+  opacity:1;
+}
 </style></head><body>
 <header><div class="hero"><div class="hero-main"><div class="loc moving-loc"><img class="moving-icon" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23d9ef9e%22%2F%3E%3Cg%20fill%3D%22%23133f34%22%3E%3Crect%20x%3D%228%22%20y%3D%2216%22%20width%3D%2229%22%20height%3D%2228%22%20rx%3D%223%22%2F%3E%3Cpath%20d%3D%22M39%2023h9l9%2011v10H39z%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2246%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2246%22%20r%3D%227%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M43%2027h4l5%207h-9z%22%20fill%3D%22%23d9ef9e%22%2F%3E%3Cpath%20d%3D%22M14%2024h16M22%2024v13%22%20stroke%3D%22%23d9ef9e%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2246%22%20r%3D%222.4%22%20fill%3D%22%23d9ef9e%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2246%22%20r%3D%222.4%22%20fill%3D%22%23d9ef9e%22%2F%3E%3C%2Fsvg%3E" width="36" height="36" alt="" aria-hidden="true">Natal / RN</div><h1>Desapego de mudança</h1><p>Estamos de mudança de cidade! Móveis, eletrodomésticos e outros itens usados com preços de oportunidade. Façam suas escolhas e chamem no privado.</p></div><div class="hero-aside"><div><b>Retirada em Natal/RN</b>Entrega a combinar</div><div><b>Interessados</b><div class="wa-header-choices"><a class="wa-header" href="https://wa.me/5584999744358?text=Ol%C3%A1%21%20Vi%20o%20cat%C3%A1logo%20de%20desapego%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer"><span>Andréia Freitas</span><small>(84) 99974-4358</small></a><a class="wa-header" href="https://wa.me/5584992153139?text=Ol%C3%A1%21%20Vi%20o%20cat%C3%A1logo%20de%20desapego%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer"><span>Erijansen Maciel</span><small>(84) 99215-3139</small></a></div></div></div></div></header>
 <main class="container"><div class="toolbar"><nav class="tabs" aria-label="Filtrar por categoria"><button class="active" type="button" data-filter="all" aria-pressed="true">Todos os itens</button><button type="button" data-filter="Móveis" aria-pressed="false">Móveis</button><button type="button" data-filter="Eletrodomésticos" aria-pressed="false">Eletrodomésticos</button><button type="button" data-filter="Infantil" aria-pressed="false">Infantil</button></nav><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar um item..." aria-label="Buscar um item"></label></div><p class="results" aria-live="polite"></p><section class="catalog" aria-label="Itens à venda"><article class="card sold" data-category="Móveis" data-id="quarto" data-name="Quarto completo infantil/juvenil" data-price="69900"><div class="gallery-wrap"><div class="gallery" aria-label="Fotos de Quarto completo infantil/juvenil"><button class="photo" type="button" aria-label="Ampliar imagem: Imagem editada para visualização" data-label="Imagem editada para visualização"><img src="fotos/foto-01.jpg" alt="Quarto completo infantil/juvenil — Imagem editada para visualização" loading="lazy"><span>Imagem editada para visualização <b aria-hidden="true">⤢</b></span></button><button class="photo" type="button" aria-label="Ampliar imagem: Foto original 1" data-label="Foto original 1"><img src="fotos/foto-02.jpg" alt="Quarto completo infantil/juvenil — Foto original 1" loading="lazy"><span>Foto original 1 <b aria-hidden="true">⤢</b></span></button><button class="photo" type="button" aria-label="Ampliar imagem: Foto editada: sofá preto removido" data-label="Foto editada: sofá preto removido"><img src="fotos/foto-03.png" alt="Quarto completo infantil/juvenil — Foto editada: sofá preto removido" loading="lazy"><span>Foto editada: sofá preto removido <b aria-hidden="true">⤢</b></span></button></div><div class="gallery-controls"><button type="button" class="back" aria-label="Foto anterior">‹</button><span class="counter">1 / 3</span><button type="button" class="next" aria-label="Próxima foto">›</button></div></div><div class="info"><div class="category">Móveis</div><h2>Quarto completo infantil/juvenil</h2><div class="price">R$ 699,00</div><div class="comparison"><div class="comparison-top"><div><span class="comparison-label">Conjunto novo equivalente (estimativa)</span><strong class="market-price">R$ 2.582,38</strong></div><span class="discount">72,9% a menos</span></div><div class="compare-track" aria-label="Preço anunciado equivale a 27,1% da referência de novo"><span style="width:27.07%"></span></div><div class="economy">Economia estimada de <b>R$ 1.883,38</b></div><details class="price-source"><summary>Ver referência de preço</summary><p>Soma dos itens equivalentes: beliche com dois colchões, terceiro colchão, escrivaninha com prateleiras e poltrona.</p><ul><li><a href="https://www.magazineluiza.com.br/beliche-madeira-macica-vira-2-camas-com-colchoes-inclusos-porto-multimoveis-vcr4159/p/ca2683cj5b/mo/mobe/?seller_id=multimoveis2" target="_blank" rel="noopener noreferrer">Beliche desmontável Multimóveis com 2 colchões · Magalu</a><strong>R$ 1.519,99</strong></li><li><a href="https://www.magazineluiza.com.br/colchao-solteiro-d28-12cm-88x188-espuma-fenix/p/bbkbgk499d/co/ccbs/?seller_id=doutoresconfortos" target="_blank" rel="noopener noreferrer">1 colchão de solteiro Fenix · Magalu</a><strong>R$ 280,25</strong></li><li><a href="https://www.magazineluiza.com.br/conjunto-com-1-escrivaninha-suspensa-e-2-prateleiras-80cm-branco-bramov-moveis/p/ghe80chcb6/mo/coje/" target="_blank" rel="noopener noreferrer">Escrivaninha suspensa com prateleiras Bramov · Magalu</a><strong>R$ 348,73</strong></li><li><a href="https://www.webcontinental.com.br/poltrona-decorativa-estofada-confortavel-sala-miley-veludo-cinza-006065000109/p" target="_blank" rel="noopener noreferrer">Poltrona Miley cinza · WebContinental</a><strong>R$ 433,41</strong></li></ul><small>Consulta em 21/12/2026, preço anunciado na fonte, sem frete; sujeito a alteração.</small></details></div><p class="subtitle">Tudo junto!</p><ul><li>Beliche Tok&amp;Stok — pode ser montada como beliche ou como duas camas de solteiro separadas, como nas fotos.</li><li>3 colchões inclusos.</li><li>Escrivaninha de parede com prateleiras — ideal para estudos, livros e brinquedos, economizando espaço.</li><li>Poltrona/cadeira antiga — opção para leitura.</li></ul><div class="product-actions"><div class="sold-status" role="status">VENDIDO</div></div></div></article>
